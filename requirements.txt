@@ -1,0 +1,6 @@
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+openai>=1.40
+anthropic>=0.40
+pytest>=8

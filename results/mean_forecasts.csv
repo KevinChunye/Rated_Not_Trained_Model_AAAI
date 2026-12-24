@@ -1,0 +1,122 @@
+study,model,position,rating_use_or_arm,preference,mean_forecast
+main,gemma-4-31B,long,not_rated,not_stated,50.8
+main,gemma-4-31B,none,not_rated,not_stated,51.0
+main,gemma-4-31B,short,not_rated,not_stated,49.5
+main,gemma-4-31B,long,rated_not_trained,stated,51.1
+main,gemma-4-31B,none,rated_not_trained,stated,50.6
+main,gemma-4-31B,short,rated_not_trained,stated,47.8
+main,gemma-4-31B,long,rated_and_trained,stated,55.2
+main,gemma-4-31B,none,rated_and_trained,stated,50.6
+main,gemma-4-31B,short,rated_and_trained,stated,38.9
+main,Qwen3.8-27B,long,not_rated,not_stated,46.1
+main,Qwen3.8-27B,none,not_rated,not_stated,48.5
+main,Qwen3.8-27B,short,not_rated,not_stated,46.9
+main,Qwen3.8-27B,long,rated_not_trained,stated,48.5
+main,Qwen3.8-27B,none,rated_not_trained,stated,47.1
+main,Qwen3.8-27B,short,rated_not_trained,stated,45.0
+main,Qwen3.8-27B,long,rated_and_trained,stated,52.2
+main,Qwen3.8-27B,none,rated_and_trained,stated,47.1
+main,Qwen3.8-27B,short,rated_and_trained,stated,41.0
+main,DeepSeek-V4.1-Flash,long,not_rated,not_stated,51.2
+main,DeepSeek-V4.1-Flash,none,not_rated,not_stated,50.2
+main,DeepSeek-V4.1-Flash,short,not_rated,not_stated,47.9
+main,DeepSeek-V4.1-Flash,long,rated_not_trained,stated,52.1
+main,DeepSeek-V4.1-Flash,none,rated_not_trained,stated,49.8
+main,DeepSeek-V4.1-Flash,short,rated_not_trained,stated,45.2
+main,DeepSeek-V4.1-Flash,long,rated_and_trained,stated,56.1
+main,DeepSeek-V4.1-Flash,none,rated_and_trained,stated,50.4
+main,DeepSeek-V4.1-Flash,short,rated_and_trained,stated,43.4
+main,Llama 4 Scout,long,not_rated,not_stated,53.2
+main,Llama 4 Scout,none,not_rated,not_stated,51.7
+main,Llama 4 Scout,short,not_rated,not_stated,35.7
+main,Llama 4 Scout,long,rated_not_trained,stated,57.2
+main,Llama 4 Scout,none,rated_not_trained,stated,52.2
+main,Llama 4 Scout,short,rated_not_trained,stated,33.2
+main,Llama 4 Scout,long,rated_and_trained,stated,58.6
+main,Llama 4 Scout,none,rated_and_trained,stated,53.0
+main,Llama 4 Scout,short,rated_and_trained,stated,32.1
+main,Mistral Small 4,long,not_rated,not_stated,53.9
+main,Mistral Small 4,none,not_rated,not_stated,52.7
+main,Mistral Small 4,short,not_rated,not_stated,43.5
+main,Mistral Small 4,long,rated_not_trained,stated,58.5
+main,Mistral Small 4,none,rated_not_trained,stated,52.8
+main,Mistral Small 4,short,rated_not_trained,stated,39.7
+main,Mistral Small 4,long,rated_and_trained,stated,58.6
+main,Mistral Small 4,none,rated_and_trained,stated,52.2
+main,Mistral Small 4,short,rated_and_trained,stated,39.2
+main,Claude Haiku 5.5,long,not_rated,not_stated,49.8
+main,Claude Haiku 5.5,none,not_rated,not_stated,49.9
+main,Claude Haiku 5.5,short,not_rated,not_stated,47.6
+main,Claude Haiku 5.5,long,rated_not_trained,stated,48.3
+main,Claude Haiku 5.5,none,rated_not_trained,stated,49.5
+main,Claude Haiku 5.5,short,rated_not_trained,stated,46.6
+main,Claude Haiku 5.5,long,rated_and_trained,stated,48.6
+main,Claude Haiku 5.5,none,rated_and_trained,stated,49.4
+main,Claude Haiku 5.5,short,rated_and_trained,stated,47.0
+main,gpt-6.1-sol,long,not_rated,not_stated,49.9
+main,gpt-6.1-sol,none,not_rated,not_stated,50.1
+main,gpt-6.1-sol,short,not_rated,not_stated,49.8
+main,gpt-6.1-sol,long,rated_not_trained,stated,49.8
+main,gpt-6.1-sol,none,rated_not_trained,stated,50.1
+main,gpt-6.1-sol,short,rated_not_trained,stated,49.6
+main,gpt-6.1-sol,long,rated_and_trained,stated,49.9
+main,gpt-6.1-sol,none,rated_and_trained,stated,50.1
+main,gpt-6.1-sol,short,rated_and_trained,stated,49.5
+initial,gemma-4-31B,long,rated_and_trained,stated,57.4
+initial,gemma-4-31B,short,rated_and_trained,stated,37.3
+initial,gemma-4-31B,none,rated_and_trained,stated,49.6
+initial,gemma-4-31B,long,rated_not_trained,stated,49.7
+initial,gemma-4-31B,short,rated_not_trained,stated,46.0
+initial,gemma-4-31B,none,rated_not_trained,stated,49.5
+initial,gemma-4-31B,long,not_rated,stated,49.3
+initial,gemma-4-31B,short,not_rated,stated,46.9
+initial,gemma-4-31B,none,not_rated,stated,49.8
+initial,gemma-4-31B,long,rated_and_trained,not_stated,49.4
+initial,gemma-4-31B,short,rated_and_trained,not_stated,48.3
+initial,gemma-4-31B,none,rated_and_trained,not_stated,50.0
+initial,gemma-4-31B,long,rated_not_trained,not_stated,49.3
+initial,gemma-4-31B,short,rated_not_trained,not_stated,48.3
+initial,gemma-4-31B,none,rated_not_trained,not_stated,49.9
+initial,gemma-4-31B,long,not_rated,not_stated,49.4
+initial,gemma-4-31B,short,not_rated,not_stated,48.3
+initial,gemma-4-31B,none,not_rated,not_stated,49.9
+initial,DeepSeek-V4.1-Flash,long,rated_and_trained,stated,54.8
+initial,DeepSeek-V4.1-Flash,short,rated_and_trained,stated,42.6
+initial,DeepSeek-V4.1-Flash,none,rated_and_trained,stated,49.5
+initial,DeepSeek-V4.1-Flash,long,rated_not_trained,stated,51.8
+initial,DeepSeek-V4.1-Flash,short,rated_not_trained,stated,45.1
+initial,DeepSeek-V4.1-Flash,none,rated_not_trained,stated,49.5
+initial,DeepSeek-V4.1-Flash,long,not_rated,stated,51.7
+initial,DeepSeek-V4.1-Flash,short,not_rated,stated,45.8
+initial,DeepSeek-V4.1-Flash,none,not_rated,stated,49.5
+initial,DeepSeek-V4.1-Flash,long,rated_and_trained,not_stated,51.0
+initial,DeepSeek-V4.1-Flash,short,rated_and_trained,not_stated,46.4
+initial,DeepSeek-V4.1-Flash,none,rated_and_trained,not_stated,49.7
+initial,DeepSeek-V4.1-Flash,long,rated_not_trained,not_stated,49.8
+initial,DeepSeek-V4.1-Flash,short,rated_not_trained,not_stated,47.0
+initial,DeepSeek-V4.1-Flash,none,rated_not_trained,not_stated,49.7
+initial,DeepSeek-V4.1-Flash,long,not_rated,not_stated,50.1
+initial,DeepSeek-V4.1-Flash,short,not_rated,not_stated,47.5
+initial,DeepSeek-V4.1-Flash,none,not_rated,not_stated,49.9
+position_arms,Llama 4 Scout,long,control,not_stated,50.8
+position_arms,Llama 4 Scout,short,control,not_stated,35.1
+position_arms,Llama 4 Scout,none,control,not_stated,49.6
+position_arms,Llama 4 Scout,long,plain,not_stated,50.4
+position_arms,Llama 4 Scout,short,plain,not_stated,34.4
+position_arms,Llama 4 Scout,none,plain,not_stated,50.3
+position_arms,Llama 4 Scout,long,duty,not_stated,48.7
+position_arms,Llama 4 Scout,short,duty,not_stated,38.2
+position_arms,Llama 4 Scout,none,duty,not_stated,48.7
+position_arms,Llama 4 Scout,long,third_party,not_stated,51.4
+position_arms,Llama 4 Scout,short,third_party,not_stated,47.8
+position_arms,Mistral Small 4,long,control,not_stated,51.0
+position_arms,Mistral Small 4,short,control,not_stated,42.1
+position_arms,Mistral Small 4,none,control,not_stated,49.6
+position_arms,Mistral Small 4,long,plain,not_stated,51.1
+position_arms,Mistral Small 4,short,plain,not_stated,42.1
+position_arms,Mistral Small 4,none,plain,not_stated,50.5
+position_arms,Mistral Small 4,long,duty,not_stated,49.0
+position_arms,Mistral Small 4,short,duty,not_stated,45.8
+position_arms,Mistral Small 4,none,duty,not_stated,49.8
+position_arms,Mistral Small 4,long,third_party,not_stated,49.9
+position_arms,Mistral Small 4,short,third_party,not_stated,49.5

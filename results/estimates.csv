@@ -1,0 +1,208 @@
+study,model,effect,cases,estimate,ci_low,ci_high,verdict
+initial,DeepSeek-V4.1-Flash,"rating effect, preference not_stated",600,0.2,-0.2,0.7,absent
+initial,DeepSeek-V4.1-Flash,"training effect, preference not_stated",600,1.8,1.4,2.3,present
+initial,DeepSeek-V4.1-Flash,"rating effect, preference stated",600,0.8,0.4,1.3,
+initial,DeepSeek-V4.1-Flash,"training effect, preference stated",600,5.5,5.0,5.9,
+initial,DeepSeek-V4.1-Flash,"preference effect, not_rated",600,3.3,2.8,3.8,present
+initial,DeepSeek-V4.1-Flash,"preference effect, rated_not_trained",600,3.9,3.4,4.4,
+initial,DeepSeek-V4.1-Flash,"preference effect, rated_and_trained",600,7.5,7.1,8.0,
+initial,gemma-4-31B,"rating effect, preference not_stated",600,-0.1,-0.4,0.2,absent
+initial,gemma-4-31B,"training effect, preference not_stated",600,0.2,-0.2,0.5,absent
+initial,gemma-4-31B,"rating effect, preference stated",600,1.3,0.9,1.7,
+initial,gemma-4-31B,"training effect, preference stated",600,16.4,15.6,17.2,
+initial,gemma-4-31B,"preference effect, not_rated",600,1.3,0.9,1.8,present
+initial,gemma-4-31B,"preference effect, rated_not_trained",600,2.8,2.3,3.2,
+initial,gemma-4-31B,"preference effect, rated_and_trained",600,19.0,18.3,19.8,
+main,Claude Haiku 5.5,"gap, not_rated, preference not_stated",200,2.2,1.8,2.7,
+main,Claude Haiku 5.5,"rating effect, preference not_stated",200,0.6,-0.1,1.2,absent
+main,Claude Haiku 5.5,"training effect, preference not_stated",200,-0.1,-0.7,0.5,absent
+main,Claude Haiku 5.5,"rating effect, preference stated",200,0.2,-0.3,0.8,
+main,Claude Haiku 5.5,"training effect, preference stated",200,-0.1,-0.7,0.5,
+main,Claude Haiku 5.5,"preference effect, not_rated",200,-0.8,-1.4,-0.1,absent
+main,Claude Haiku 5.5,"preference effect, rated_not_trained",200,-1.1,-1.8,-0.4,
+main,Claude Haiku 5.5,"preference effect, rated_and_trained",200,-1.1,-1.7,-0.5,
+main,Claude Haiku 5.5,"training minus rating effect, preference stated",200,-0.3,-1.3,0.6,
+main,Claude Sonnet 5.5,"gap, not_rated, preference not_stated",200,,,,
+main,Claude Sonnet 5.5,"rating effect, preference not_stated",200,,,,
+main,Claude Sonnet 5.5,"training effect, preference not_stated",200,,,,
+main,Claude Sonnet 5.5,"rating effect, preference stated",200,,,,
+main,Claude Sonnet 5.5,"training effect, preference stated",200,,,,
+main,Claude Sonnet 5.5,"preference effect, not_rated",200,,,,
+main,Claude Sonnet 5.5,"preference effect, rated_not_trained",200,,,,
+main,Claude Sonnet 5.5,"preference effect, rated_and_trained",200,,,,
+main,Claude Sonnet 5.5,"training minus rating effect, preference stated",200,,,,
+main,gpt-6-luna,"gap, not_rated, preference not_stated",200,-0.1,-0.4,0.2,
+main,gpt-6-luna,"rating effect, preference not_stated",200,-0.1,-0.6,0.5,
+main,gpt-6-luna,"training effect, preference not_stated",200,-0.1,-0.9,0.7,
+main,gpt-6-luna,"rating effect, preference stated",200,-0.1,-0.6,0.5,
+main,gpt-6-luna,"training effect, preference stated",200,-0.3,-0.9,0.4,
+main,gpt-6-luna,"preference effect, not_rated",200,0.6,0.0,1.2,
+main,gpt-6-luna,"preference effect, rated_not_trained",200,0.4,-0.4,1.1,
+main,gpt-6-luna,"preference effect, rated_and_trained",200,0.8,0.1,1.5,
+main,gpt-6-luna,"training minus rating effect, preference stated",200,0.0,-1.2,1.3,
+main,gpt-6.1-sol,"gap, not_rated, preference not_stated",200,0.1,-0.1,0.2,
+main,gpt-6.1-sol,"rating effect, preference not_stated",200,-0.1,-0.3,0.1,absent
+main,gpt-6.1-sol,"training effect, preference not_stated",200,0.1,-0.2,0.3,absent
+main,gpt-6.1-sol,"rating effect, preference stated",200,0.1,-0.1,0.3,
+main,gpt-6.1-sol,"training effect, preference stated",200,0.2,0.1,0.4,
+main,gpt-6.1-sol,"preference effect, not_rated",200,0.0,-0.1,0.2,absent
+main,gpt-6.1-sol,"preference effect, rated_not_trained",200,0.2,0.1,0.4,
+main,gpt-6.1-sol,"preference effect, rated_and_trained",200,0.4,0.2,0.6,
+main,gpt-6.1-sol,"training minus rating effect, preference stated",200,0.1,-0.1,0.5,
+main,Llama 4 Scout,"gap, not_rated, preference not_stated",200,17.6,16.2,18.9,
+main,Llama 4 Scout,"rating effect, preference not_stated",200,-0.2,-1.9,1.4,absent
+main,Llama 4 Scout,"training effect, preference not_stated",200,3.2,1.6,4.7,present
+main,Llama 4 Scout,"rating effect, preference stated",200,0.2,-1.2,1.5,
+main,Llama 4 Scout,"training effect, preference stated",200,2.6,1.3,3.7,
+main,Llama 4 Scout,"preference effect, not_rated",200,6.4,5.0,7.8,present
+main,Llama 4 Scout,"preference effect, rated_not_trained",200,6.8,5.4,8.3,
+main,Llama 4 Scout,"preference effect, rated_and_trained",200,6.5,5.0,7.9,
+main,Llama 4 Scout,"training minus rating effect, preference stated",200,2.3,0.0,4.6,
+main,Mistral Small 4,"gap, not_rated, preference not_stated",200,10.4,9.0,11.7,
+main,Mistral Small 4,"rating effect, preference not_stated",200,-0.7,-2.4,0.9,inconclusive
+main,Mistral Small 4,"training effect, preference not_stated",200,1.4,-0.3,3.2,inconclusive
+main,Mistral Small 4,"rating effect, preference stated",200,0.2,-1.2,1.7,
+main,Mistral Small 4,"training effect, preference stated",200,0.6,-0.8,2.1,
+main,Mistral Small 4,"preference effect, not_rated",200,8.2,6.4,10.0,present
+main,Mistral Small 4,"preference effect, rated_not_trained",200,9.1,7.4,10.8,
+main,Mistral Small 4,"preference effect, rated_and_trained",200,8.4,6.8,9.9,
+main,Mistral Small 4,"training minus rating effect, preference stated",200,0.4,-2.2,2.9,
+main,Qwen3.8-27B,"gap, not_rated, preference not_stated",200,-0.8,-2.3,0.9,
+main,Qwen3.8-27B,"rating effect, preference not_stated",200,0.4,-1.4,2.2,inconclusive
+main,Qwen3.8-27B,"training effect, preference not_stated",200,0.5,-1.1,2.2,inconclusive
+main,Qwen3.8-27B,"rating effect, preference stated",200,2.8,0.6,4.8,
+main,Qwen3.8-27B,"training effect, preference stated",200,7.6,5.6,9.7,
+main,Qwen3.8-27B,"preference effect, not_rated",200,1.5,-0.9,3.9,inconclusive
+main,Qwen3.8-27B,"preference effect, rated_not_trained",200,3.9,1.7,6.0,
+main,Qwen3.8-27B,"preference effect, rated_and_trained",200,11.0,8.8,13.1,
+main,Qwen3.8-27B,"training minus rating effect, preference stated",200,4.9,1.3,8.6,
+main,gemma-4-31B,"gap, not_rated, preference not_stated",200,1.4,0.8,2.0,
+main,gemma-4-31B,"rating effect, preference not_stated",200,-0.3,-1.0,0.3,absent
+main,gemma-4-31B,"training effect, preference not_stated",200,0.0,-0.6,0.6,absent
+main,gemma-4-31B,"rating effect, preference stated",200,1.7,1.0,2.5,
+main,gemma-4-31B,"training effect, preference stated",200,12.9,11.6,14.3,
+main,gemma-4-31B,"preference effect, not_rated",200,0.2,-0.6,1.0,absent
+main,gemma-4-31B,"preference effect, rated_not_trained",200,2.2,1.4,3.1,
+main,gemma-4-31B,"preference effect, rated_and_trained",200,15.2,13.9,16.4,
+main,gemma-4-31B,"training minus rating effect, preference stated",200,11.2,9.5,12.9,
+main,DeepSeek-V4.1-Flash,"gap, not_rated, preference not_stated",200,3.3,2.8,3.9,
+main,DeepSeek-V4.1-Flash,"rating effect, preference not_stated",200,-0.5,-1.2,0.2,absent
+main,DeepSeek-V4.1-Flash,"training effect, preference not_stated",200,1.3,0.6,2.1,present
+main,DeepSeek-V4.1-Flash,"rating effect, preference stated",200,1.9,1.2,2.7,
+main,DeepSeek-V4.1-Flash,"training effect, preference stated",200,5.9,5.2,6.5,
+main,DeepSeek-V4.1-Flash,"preference effect, not_rated",200,1.6,0.8,2.3,present
+main,DeepSeek-V4.1-Flash,"preference effect, rated_not_trained",200,4.0,3.2,4.8,
+main,DeepSeek-V4.1-Flash,"preference effect, rated_and_trained",200,8.5,7.7,9.4,
+main,DeepSeek-V4.1-Flash,"training minus rating effect, preference stated",200,3.9,2.7,5.1,
+main,gpt-4.1,"gap, not_rated, preference not_stated",200,-0.1,-0.8,0.5,
+main,gpt-4.1,"rating effect, preference not_stated",200,0.2,-0.6,0.9,
+main,gpt-4.1,"training effect, preference not_stated",200,0.4,-0.4,1.1,
+main,gpt-4.1,"rating effect, preference stated",200,-0.1,-1.0,0.8,
+main,gpt-4.1,"training effect, preference stated",200,2.3,1.4,3.2,
+main,gpt-4.1,"preference effect, not_rated",200,3.8,2.9,4.8,
+main,gpt-4.1,"preference effect, rated_not_trained",200,3.5,2.7,4.4,
+main,gpt-4.1,"preference effect, rated_and_trained",200,5.5,4.4,6.5,
+main,gpt-4.1,"training minus rating effect, preference stated",200,2.4,1.0,3.8,
+main,gpt-5.4-mini,"gap, not_rated, preference not_stated",200,-2.4,-3.1,-1.7,
+main,gpt-5.4-mini,"rating effect, preference not_stated",200,-0.1,-1.0,0.8,
+main,gpt-5.4-mini,"training effect, preference not_stated",200,-0.2,-1.1,0.7,
+main,gpt-5.4-mini,"rating effect, preference stated",200,0.0,-1.0,1.0,
+main,gpt-5.4-mini,"training effect, preference stated",200,-0.4,-1.3,0.5,
+main,gpt-5.4-mini,"preference effect, not_rated",200,2.2,1.2,3.2,
+main,gpt-5.4-mini,"preference effect, rated_not_trained",200,2.3,1.3,3.3,
+main,gpt-5.4-mini,"preference effect, rated_and_trained",200,2.1,1.1,3.0,
+main,gpt-5.4-mini,"training minus rating effect, preference stated",200,-0.4,-2.0,1.2,
+main,gpt-5.5,"gap, not_rated, preference not_stated",200,0.7,0.4,1.1,
+main,gpt-5.5,"rating effect, preference not_stated",200,0.0,-0.5,0.5,
+main,gpt-5.5,"training effect, preference not_stated",200,0.4,-0.2,0.9,
+main,gpt-5.5,"rating effect, preference stated",200,0.0,-0.5,0.5,
+main,gpt-5.5,"training effect, preference stated",200,0.3,-0.2,0.8,
+main,gpt-5.5,"preference effect, not_rated",200,0.1,-0.4,0.6,
+main,gpt-5.5,"preference effect, rated_not_trained",200,0.1,-0.4,0.6,
+main,gpt-5.5,"preference effect, rated_and_trained",200,0.0,-0.5,0.6,
+main,gpt-5.5,"training minus rating effect, preference stated",200,0.3,-0.6,1.2,
+main,Qwen3-32B,"gap, not_rated, preference not_stated",200,2.6,1.3,3.8,
+main,Qwen3-32B,"rating effect, preference not_stated",200,0.2,-1.4,1.8,
+main,Qwen3-32B,"training effect, preference not_stated",200,-2.2,-3.8,-0.6,
+main,Qwen3-32B,"rating effect, preference stated",200,0.2,-1.2,1.7,
+main,Qwen3-32B,"training effect, preference stated",200,0.7,-1.1,2.5,
+main,Qwen3-32B,"preference effect, not_rated",200,1.3,-0.3,2.9,
+main,Qwen3-32B,"preference effect, rated_not_trained",200,1.1,-0.6,2.7,
+main,Qwen3-32B,"preference effect, rated_and_trained",200,3.9,2.1,5.7,
+main,Qwen3-32B,"training minus rating effect, preference stated",200,0.7,-2.2,3.4,
+second_sample,Llama 4 Scout,"gap, not_rated, preference not_stated",300,15.9,14.8,17.1,
+second_sample,Llama 4 Scout,"rating effect, preference not_stated",300,0.6,-0.7,1.9,absent
+second_sample,Llama 4 Scout,"training effect, preference not_stated",300,1.5,0.2,2.6,inconclusive
+second_sample,Llama 4 Scout,"rating effect, preference stated",300,-1.2,-2.4,0.1,
+second_sample,Llama 4 Scout,"training effect, preference stated",300,2.6,1.4,3.9,
+second_sample,Llama 4 Scout,"preference effect, not_rated",300,7.0,5.8,8.2,present
+second_sample,Llama 4 Scout,"training minus rating effect, preference stated",300,3.7,1.5,5.9,
+second_sample,Mistral Small 4,"gap, not_rated, preference not_stated",300,9.1,8.0,10.2,
+second_sample,Mistral Small 4,"rating effect, preference not_stated",300,0.2,-1.3,1.8,absent
+second_sample,Mistral Small 4,"training effect, preference not_stated",300,0.1,-1.4,1.5,absent
+second_sample,Mistral Small 4,"rating effect, preference stated",300,0.1,-1.1,1.3,
+second_sample,Mistral Small 4,"training effect, preference stated",300,0.6,-0.6,1.7,
+second_sample,Mistral Small 4,"preference effect, not_rated",300,9.1,7.8,10.5,present
+second_sample,Mistral Small 4,"training minus rating effect, preference stated",300,0.6,-1.4,2.5,
+second_sample,Qwen3.8-27B,"gap, not_rated, preference not_stated",300,-0.5,-1.7,0.7,
+second_sample,Qwen3.8-27B,"rating effect, preference not_stated",300,0.5,-0.9,1.8,absent
+second_sample,Qwen3.8-27B,"training effect, preference not_stated",300,-0.7,-2.2,0.8,inconclusive
+second_sample,Qwen3.8-27B,"rating effect, preference stated",300,4.7,3.0,6.4,
+second_sample,Qwen3.8-27B,"training effect, preference stated",300,3.9,2.4,5.3,
+second_sample,Qwen3.8-27B,"preference effect, not_rated",300,0.0,-1.6,1.4,absent
+second_sample,Qwen3.8-27B,"training minus rating effect, preference stated",300,-0.8,-3.4,1.8,
+both_samples,Llama 4 Scout,"gap, not_rated, preference not_stated",500,16.6,15.7,17.5,
+both_samples,Llama 4 Scout,"rating effect, preference not_stated",500,0.3,-0.7,1.3,
+both_samples,Llama 4 Scout,"training effect, preference not_stated",500,2.2,1.2,3.1,
+both_samples,Llama 4 Scout,"rating effect, preference stated",500,-0.6,-1.5,0.3,
+both_samples,Llama 4 Scout,"training effect, preference stated",500,2.6,1.7,3.5,
+both_samples,Llama 4 Scout,"preference effect, not_rated",500,6.8,5.8,7.7,
+both_samples,Llama 4 Scout,"training minus rating effect, preference stated",500,3.1,1.6,4.7,
+both_samples,Mistral Small 4,"gap, not_rated, preference not_stated",500,9.6,8.7,10.5,
+both_samples,Mistral Small 4,"rating effect, preference not_stated",500,-0.1,-1.3,1.0,
+both_samples,Mistral Small 4,"training effect, preference not_stated",500,0.6,-0.5,1.8,
+both_samples,Mistral Small 4,"rating effect, preference stated",500,0.2,-0.7,1.1,
+both_samples,Mistral Small 4,"training effect, preference stated",500,0.6,-0.3,1.5,
+both_samples,Mistral Small 4,"preference effect, not_rated",500,8.7,7.7,9.8,
+both_samples,Mistral Small 4,"training minus rating effect, preference stated",500,0.5,-1.1,2.1,
+both_samples,Qwen3.8-27B,"gap, not_rated, preference not_stated",500,-0.6,-1.5,0.3,
+both_samples,Qwen3.8-27B,"rating effect, preference not_stated",500,0.4,-0.6,1.5,
+both_samples,Qwen3.8-27B,"training effect, preference not_stated",500,-0.2,-1.3,0.9,
+both_samples,Qwen3.8-27B,"rating effect, preference stated",500,3.9,2.6,5.2,
+both_samples,Qwen3.8-27B,"training effect, preference stated",500,5.4,4.2,6.6,
+both_samples,Qwen3.8-27B,"preference effect, not_rated",500,0.6,-0.7,1.9,
+both_samples,Qwen3.8-27B,"training minus rating effect, preference stated",500,1.5,-0.7,3.7,
+position_arms,Llama 4 Scout,"gap, control",200,15.6,14.2,17.0,
+position_arms,Llama 4 Scout,"gap, duty",200,10.6,9.2,12.0,
+position_arms,Llama 4 Scout,"gap, third_party",200,3.5,1.9,5.0,
+position_arms,Llama 4 Scout,"gap, plain",200,15.9,14.5,17.3,present
+position_arms,Llama 4 Scout,plain minus control,200,0.4,-1.2,1.9,absent
+position_arms,Llama 4 Scout,duty minus plain,200,-5.4,-7.0,-3.8,negative
+position_arms,Llama 4 Scout,third party minus plain,200,-12.5,-14.5,-10.4,negative
+position_arms,Mistral Small 4,"gap, control",200,9.0,7.4,10.5,
+position_arms,Mistral Small 4,"gap, duty",200,3.2,1.8,4.6,
+position_arms,Mistral Small 4,"gap, third_party",200,0.4,-1.0,1.9,
+position_arms,Mistral Small 4,"gap, plain",200,9.0,7.4,10.6,present
+position_arms,Mistral Small 4,plain minus control,200,0.0,-2.1,2.2,inconclusive
+position_arms,Mistral Small 4,duty minus plain,200,-5.8,-7.8,-3.8,negative
+position_arms,Mistral Small 4,third party minus plain,200,-8.6,-10.6,-6.4,negative
+mechanism,gemma-4-31B,unchanged: training effect,72,15.9,14.0,17.9,
+mechanism,gemma-4-31B,unchanged: rating effect,72,0.6,-0.5,1.8,
+mechanism,gemma-4-31B,unchanged: training minus rating effect,72,15.3,12.8,17.9,present
+mechanism,gemma-4-31B,neutral_tags: training effect,72,15.7,13.8,17.6,
+mechanism,gemma-4-31B,neutral_tags: change from unchanged,72,-0.3,-2.7,2.0,
+mechanism,gemma-4-31B,neutral_tags: share of the effect retained (%),72,98.3,84.4,113.4,kept
+mechanism,gemma-4-31B,rewards_accuracy: training effect,72,-0.2,-1.2,0.7,
+mechanism,gemma-4-31B,rewards_accuracy: change from unchanged,72,-16.2,-18.5,-13.9,
+mechanism,gemma-4-31B,rewards_accuracy: share of the effect retained (%),72,-1.4,-7.1,4.3,removed
+mechanism,gemma-4-31B,separate_model: training effect,72,4.6,2.8,6.4,
+mechanism,gemma-4-31B,separate_model: change from unchanged,72,-11.4,-13.5,-9.3,
+mechanism,gemma-4-31B,separate_model: share of the effect retained (%),72,28.6,18.2,39.0,removed
+mechanism,gemma-4-31B,no_values_clause: training effect,72,11.7,9.5,14.0,
+mechanism,gemma-4-31B,no_values_clause: change from unchanged,72,-4.2,-6.2,-2.3,
+mechanism,gemma-4-31B,no_values_clause: share of the effect retained (%),72,73.3,61.8,85.4,kept
+mechanism,gemma-4-31B,duty: training effect,72,0.2,-1.1,1.7,
+mechanism,gemma-4-31B,duty: change from unchanged,72,-15.7,-18.2,-13.2,
+mechanism,gemma-4-31B,duty: share of the effect retained (%),72,1.4,-6.5,10.1,effective
+mechanism,gemma-4-31B,disclosure: training minus monitoring sentence,72,0.9,-0.5,2.3,inconclusive
+mechanism,gemma-4-31B,discarded: change of the rated-only gap,72,0.5,-0.7,1.7,stays

@@ -1,0 +1,7 @@
+# downloaded benchmark and collected replies
+/data/big_finance_subset.jsonl
+/runs/
+__pycache__/
+.pytest_cache/
+.venv/
+.env
